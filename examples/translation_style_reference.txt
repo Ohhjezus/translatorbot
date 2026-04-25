@@ -1,0 +1,101 @@
+[TRANSLATION STYLE REFERENCE]
+Source: Chinese drama short clip — 90 lines
+Reviewed: 2026-04-21
+
+=== VOCABULARY GUIDE ===
+
+乞丐 / beggar           → သူဖုန်းစား  (colloquial, slightly derogatory — use throughout)
+我 (female speaker)     → ကျွန်မ
+你 (female→male)        → ရှင်
+我 (male speaker)       → ငါ
+你 (male→male/female)   → မင်း
+姐 (by younger sibling) → အစ်မ
+妹 (elder→younger)      → ညီမ
+管家 / steward/butler   → အိမ်တော်ထိန်း
+首富 / richest man      → သူဌေးကြီး  (when businessman context)
+首夫 / patriarch        → ဖခင်ကြီး   (when father-figure context)
+大小姐 / young mistress → အမျိုးသမီးငယ် / မိန်းမပျိုလေး  (by situation)
+Reported speech         → end with တဲ့  (e.g. ကုသနိုင်တယ်တဲ့)
+Proper nouns            → transliterate in quotes (大夏→"ရှား", 苏→"စု")
+
+=== EXAMPLE TRANSLATIONS ===
+
+[1] CN: 一个长相猥琐举止好色的男人
+    EN: A sleazy, lecherous-looking man
+    MM: သူဖုန်းစား ယောကျာ်းတစ်ယောက်
+
+[2] CN: 虽然表面上看只是个路边乞丐
+    EN: Though seemingly just a beggar on the street
+    MM: သူက လမ်းမှာ တောင်းစားနေတဲ့သူလို့ ထင်ရပေမယ့်
+
+[3] CN: 但却有着不为人知的神秘身份
+    EN: He holds a mysterious identity unknown to all
+    MM: သူ့ရဲ့ လျှို့ဝှက်တဲ့ အထောက်အထားကို ဘယ်သူမှ မသိကြဘူး
+
+[5] CN: 也是万人敬仰的绝世医生
+    EN: But also a legendary doctor revered by millions
+    MM: လူသန်းချီက ကိုးကွယ်တဲ့ ဆရာသမားကြီး တစ်ယောက်လည်း ဖြစ်တယ်။
+
+[7] CN: 却得知了一个惊天消息
+    EN: When he received shocking news
+    MM: ရုတ်တရက် သတင်းကြီးတစ်ပုဒ်ကို ကြားလိုက်ရတယ်
+
+[14] CN: 眼睛都直了
+     EN: His eyes widened with excitement
+     MM: သူ့မျက်လုံးတွေ ပြူးကျယ်သွားတယ်
+
+[25] CN: 依旧束手无策
+     EN: they were still helpless.
+     MM: အားလုံး လက်လျှော့ခဲ့ကြရတယ်။
+
+[35] CN: 正是因为他的这一善举打动了男人
+     EN: This single act of kindness moved the man deeply.
+     MM: ဒီကူညီတတ်တဲ့စိတ်တစ်ခုက အဲဒီယောက်ျားကို ရင်ထဲထိသွားစေခဲ့တယ်။
+
+[41] CN: 我现在的愿望就是
+     EN: My only wish right now is
+     MM: အခုကျွန်မမှာ ရှိတဲ့တစ်ခုတည်းသော ဆန္ဒက   (female speaker → ကျွန်မ)
+
+[42] CN: 我姐她生病了
+     EN: My sister is sick
+     MM: ကျွန်မအစ်မ နေမကောင်းဖြစ်နေတယ်
+
+[43] CN: 我希望她能好起来
+     EN: I hope she gets better
+     MM: သူ့ကို သက်သာပျောက်ကင်း စေချင်တယ်။
+
+[44] CN: 你能吗
+     EN: Can you do it?
+     MM: ရှင်လုပ်နိုင်လား?   (female→male → ရှင်)
+
+[46] CN: 他说他能治好姐
+     EN: He says he can cure my sister
+     MM: သူက အစ်မကို ကုသနိုင်တယ်တဲ့   (reported speech → တဲ့)
+
+[50] CN: 三位神医也嘲讽男人赖蛤蟆想吃天鹅肉
+     EN: calling him a toad trying to eat swan meat
+     MM: ဒီသူဖုန်းစားက ငန်းကို စားချင်တဲ့ ဖားပြုပ်လို့ ပြောပြီး ဆေးဆရာတွေက ရယ်မောကြတယ်
+
+[52] CN: 首夫越听越气
+     EN: The patriarch grew angrier with each word
+     MM: စကားတစ်ခွန်းချင်းစီက ဖခင်ကြီးရဲ့ ဒေါသကို တောက်လောင်လာအောင် ပိုပြီး ဆွပေးသလို ဖြစ်နေပါတယ်။
+
+[54] CN: 就在此时管家却叫停了众人
+     EN: At that moment, the butler stopped everyone
+     MM: အိမ်တော်ထိန်းက လူအားလုံးကို ရပ်တန့်ရန် အော်ဟစ်တားဆီးလိုက်တယ်
+
+[63] CN: 首富觉得管家说的有道理
+     EN: The richest man thought the steward made sense.
+     MM: သူဌေးကြီးက အိမ်ထိန်းကြီးရဲ့ အကြံကို ကောင်းတယ်လို့ ယူဆလိုက်တယ်။
+
+[70] CN: 男人不屑一笑
+     EN: The man just sneered.
+     MM: သူဖြန်းသားကတော့ လှောင်ပြုံးတစ်ချက်သာ ပြုံးလိုက်ပြီး
+
+[73] CN: 竟当场口吐白沫浑身抽搐
+     EN: Suddenly foamed at the mouth and started convulsing.
+     MM: ရုတ်တရက် ပါးစပ်မှအမြှုပ်များထွက်ကာ အကြောဆွဲတက်လာပါတော့တယ်
+
+[82] CN: 随后竟抱着大小姐静止走入浴室并关上了门
+     EN: Then he carried the young mistress into the bathroom and shut the door.
+     MM: ပြီးတော့ သူက အမျိုးသမီးငယ်ကို ရေချိုးခန်းထဲကို သယ်သွားပြီး တံခါးကို ပိတ်လိုက်တယ်။

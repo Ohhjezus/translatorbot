@@ -1,0 +1,35 @@
+{
+  "users": {
+    "6527410924": {
+      "username": "OhhJesus",
+      "first_seen": "2026-04-19T09:47:48.638618",
+      "actions": 57,
+      "last_seen": "2026-04-22T23:29:45.198209"
+    },
+    "1791322603": {
+      "username": null,
+      "first_seen": "2026-04-19T17:24:18.142697",
+      "actions": 10,
+      "last_seen": "2026-04-20T18:52:46.594562"
+    },
+    "6614376417": {
+      "username": "zilalem_0609",
+      "first_seen": "2026-04-20T00:20:51.300789",
+      "actions": 1,
+      "last_seen": "2026-04-20T00:20:51.300807"
+    },
+    "8316026774": {
+      "username": null,
+      "first_seen": "2026-04-20T03:59:23.743918",
+      "actions": 41,
+      "last_seen": "2026-04-23T16:49:50.448720"
+    }
+  },
+  "totals": {
+    "videos": 59,
+    "translations": 45,
+    "trims": 0,
+    "compressions": 0,
+    "audio_extracts": 0
+  }
+}

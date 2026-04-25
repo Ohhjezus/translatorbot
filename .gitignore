@@ -1,0 +1,48 @@
+# Environment & secrets
+.env
+*.env
+
+# Download/output directories
+downloads/
+output/
+subs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Temp files
+tmp*/
+*.tmp
+
+# Build archives
+*.7z
+*.zip
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude memory (local only)
+.claude/
+
+# Telegram local API server data
+server/
+
+# Large media files
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
